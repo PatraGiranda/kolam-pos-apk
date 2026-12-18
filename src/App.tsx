@@ -28,6 +28,8 @@ import {
   FolderOpen,
   Trash2
 } from 'lucide-react';
+import { Filesystem, Directory } from '@capacitor/filesystem';
+import { Share } from '@capacitor/share';
 
 // ============================================================================
 // 1. DATA MASTER & KONFIGURASI AWAL KASIR KOLAM
